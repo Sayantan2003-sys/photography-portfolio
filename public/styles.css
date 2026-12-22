@@ -335,7 +335,9 @@ nav {
   text-align: center;
 }
 
-.contact__content input {
+
+.contact__content input,
+.contact__content textarea {
   width: 100%;
   padding: 1rem;
   margin-bottom: 1rem;
@@ -343,8 +345,15 @@ nav {
   border: none;
   border-bottom: 1px solid var(--text-light);
   font-size: 1rem;
+  font-family: inherit;
   color: var(--text-light);
   background-color: transparent;
+}
+
+.contact__content textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
 }
 
 .contact__content .btn {
