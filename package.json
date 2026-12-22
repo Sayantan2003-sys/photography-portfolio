@@ -1,0 +1,16 @@
+{
+  "name": "photography_portfolio",
+  "version": "1.0.0",
+  "description": "Learn how to build a stunning and responsive photography portfolio website using HTML, CSS, and JavaScript",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^10.6.10"
+  }
+}
