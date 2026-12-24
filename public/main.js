@@ -18,60 +18,71 @@ navLinks.addEventListener("click", (e) => {
 });
 
 const scrollRevealOption = {
-  distance: "50px",
+  distance: "30px",
   origin: "bottom",
-  duration: 1000,
+  duration: 700,
+  reset: false,
 };
 
+// Header Section
 ScrollReveal().reveal(".header__image img", {
   ...scrollRevealOption,
   origin: "right",
 });
+
 ScrollReveal().reveal(".header__content h1", {
   ...scrollRevealOption,
-  delay: 500,
-});
-ScrollReveal().reveal(".header__content h2", {
-  ...scrollRevealOption,
-  delay: 1000,
-});
-ScrollReveal().reveal(".header__btn", {
-  ...scrollRevealOption,
-  delay: 1500,
+  delay: 100,
 });
 
+ScrollReveal().reveal(".header__content h2", {
+  ...scrollRevealOption,
+  delay: 200,
+});
+
+ScrollReveal().reveal(".header__btn", {
+  ...scrollRevealOption,
+  delay: 300,
+});
+
+// About Section
 ScrollReveal().reveal(".about__image img", {
   ...scrollRevealOption,
   origin: "left",
 });
+
 ScrollReveal().reveal(".about__content .section__header", {
   ...scrollRevealOption,
-  delay: 500,
-});
-ScrollReveal().reveal(".about__content p", {
-  ...scrollRevealOption,
-  delay: 1000,
-  interval: 500,
-});
-ScrollReveal().reveal(".about__btn", {
-  ...scrollRevealOption,
-  delay: 2000,
+  delay: 100,
 });
 
+ScrollReveal().reveal(".about__content p", {
+  ...scrollRevealOption,
+  delay: 200,
+  interval: 100,
+});
+
+ScrollReveal().reveal(".about__btn", {
+  ...scrollRevealOption,
+  delay: 300,
+});
+
+// Blog Section
 ScrollReveal().reveal(".blog__card", {
-  duration: 1000,
-  interval: 500,
+  duration: 700,
+  interval: 150,
+  reset: false,
 });
 
 ScrollReveal().reveal(".blog__btn", {
   ...scrollRevealOption,
-  delay: 2000,
+  delay: 200,
 });
 
+// Contact Section
 ScrollReveal().reveal(".contact__image img", {
   ...scrollRevealOption,
 });
-
 
 // ===================================
 // CONTACT FORM
